@@ -4,7 +4,7 @@
 
 ## Overview
 
-unanswered finds open-source asks nobody answered — maintainer-opened `help wanted` issues with no assignee and no comments — matches them to what the visitor knows, and drafts a first reply. Live at https://unanswered.hyperdrift.io (port 3015, per `infra/group_vars/apps.yml`). Built for the DEV Weekend Challenge: Generosity Edition; load the `contest` skill for submission or post-contest work.
+unanswered finds open-source asks nobody answered — maintainer-opened `help wanted` issues with no assignee and no comments — matches them to what the visitor knows, and drafts a first reply. Live at https://unanswered.hyperdrift.io (port 3015, per `infra/group_vars/apps.yml`). Built for the DEV Weekend Challenge: Generosity Edition; load the `hd-contest` skill for submission or post-contest work.
 
 ## Product boundary
 
